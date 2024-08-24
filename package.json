@@ -1,7 +1,8 @@
 {
-  "name": "krishna",
-  "displayName": "Krishna Theme",
-  "description": "The Dark theme.",
+  "name": "CodeCofee",
+  "displayName": "CodeCofee Dark Theme",
+  "description": "Dark theme by Balkishan D.",
+  "icon": "icon.png",
   "version": "0.0.1",
   "engines": {
     "vscode": "^1.82.0"
@@ -9,12 +10,17 @@
   "categories": [
     "Themes"
   ],
-  "contributes": {
+  "contributes": {  
     "themes": [
       {
-        "label": "Krishna Theme",
+        "label": "CodeCofee Theme Dark Vibrant",
         "uiTheme": "vs-dark",
-        "path": "./themes/Krishna Theme-color-theme.json"
+        "path": "./themes/codecofee-vibrant-Theme-color-theme.json"
+      },
+      {
+        "label": "CodeCofee theme dark easy",
+        "uiTheme": "vs-dark",
+        "path": "./themes/codecofee-easy-color-theme.json"
       }
     ]
   }
