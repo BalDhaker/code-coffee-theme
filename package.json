@@ -10,7 +10,7 @@
   "categories": [
     "Themes"
   ],
-  "contributes": {  
+  "contributes": {
     "themes": [
       {
         "label": "CodeCofee Theme Dark Vibrant",
@@ -23,5 +23,8 @@
         "path": "./themes/codecofee-easy-color-theme.json"
       }
     ]
+  },
+  "devDependencies": {
+    "stylelint-recommended-conf": "^1.5.2"
   }
 }
